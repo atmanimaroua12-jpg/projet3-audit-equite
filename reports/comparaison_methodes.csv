@@ -1,0 +1,7 @@
+,accuracy,balanced_accuracy,f1,selection_rate,dp_diff,dp_ratio,eopp_diff,eodds_diff
+référence,0.8455,0.7628,0.6529,0.2042,0.1845,0.3044,0.0917,0.0917
+ignorance (sans sexe),0.8452,0.7626,0.6524,0.2045,0.178,0.3241,0.0668,0.0807
+pondération (reweighing),0.8408,0.7464,0.6306,0.1902,0.0887,0.5959,0.1486,0.1486
+seuils par groupe - parité démo.,0.8263,0.711,0.5753,0.1681,0.0095,0.9456,0.3677,0.3677
+seuils par groupe - égalité chances,0.8428,0.7682,0.6566,0.2171,0.1566,0.4176,0.0132,0.0654
+"ExpGrad (parité démo., eps=0.01)",0.8328,0.7229,0.5953,0.1724,0.015,0.9156,0.3364,0.3364

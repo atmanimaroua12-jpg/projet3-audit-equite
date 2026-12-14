@@ -1,0 +1,14 @@
+{
+  "seuils": {
+    "DP_MAX": 0.05,
+    "EOPP_MAX": 0.05,
+    "ACC_LOSS_MAX": 0.02
+  },
+  "candidats_conformes": [
+    "seuils par groupe - parité démo.",
+    "seuils par groupe - égalité chances",
+    "ExpGrad (parité démo., eps=0.01)"
+  ],
+  "exactitude_reference": 0.8455,
+  "proxy_sexe_exactitude": 0.8472
+}

@@ -1,0 +1,13 @@
+,groupe,effectif,taux_base_P(Y=1),taux_selection,TPR,FPR,exactitude
+référence,Female,2155,0.1095,0.0807,0.5254,0.0261,0.9248
+référence,Male,4358,0.3056,0.2653,0.6171,0.1104,0.8063
+ignorance (sans sexe),Female,2155,0.1095,0.0854,0.5466,0.0287,0.9248
+ignorance (sans sexe),Male,4358,0.3056,0.2634,0.6134,0.1094,0.8059
+pondération (reweighing),Female,2155,0.1095,0.1309,0.6907,0.062,0.9109
+pondération (reweighing),Male,4358,0.3056,0.2196,0.542,0.0777,0.8061
+seuils par groupe - parité démo.,Female,2155,0.1095,0.1745,0.8008,0.0974,0.8914
+seuils par groupe - parité démo.,Male,4358,0.3056,0.165,0.4332,0.0469,0.7942
+seuils par groupe - égalité chances,Female,2155,0.1095,0.1123,0.6356,0.0479,0.9174
+seuils par groupe - égalité chances,Male,4358,0.3056,0.2689,0.6224,0.1134,0.8059
+"ExpGrad (parité démo., eps=0.01)",Female,2155,0.1095,0.1624,0.7966,0.0844,0.9026
+"ExpGrad (parité démo., eps=0.01)",Male,4358,0.3056,0.1774,0.4602,0.0529,0.7983
